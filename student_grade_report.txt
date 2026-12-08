@@ -1,0 +1,5 @@
+STUDENT GRADE REPORT
+
+Name: Jaya | Marks: 77 | Grade: C
+Name: Jaya K | Marks: 44 | Grade: E
+Name: Jai | Marks: 88 | Grade: B
